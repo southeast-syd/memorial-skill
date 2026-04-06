@@ -11,8 +11,8 @@
 
 &nbsp;
 
-提供逝者/亲人的原材料（微信聊天记录、QQ消息、朋友圈截图、照片、纪念文章）加上你的主观描述  
-生成一个**尽量贴近 ta 气质的纪念 AI Skill**  
+提供逝者/亲人的原材料（微信聊天记录、QQ消息、朋友圈截图、照片、纪念文章）加上你的主观描述
+生成一个**尽量贴近 ta 气质的纪念 AI Skill**
 用 ta 的口头禅说话，用 ta 可能会用的方式回复你，记得你们一起经历过的那些平凡又重要的时刻。
 
 ⚠️ **本项目仅用于个人悼念与情感疗愈，不用于骚扰、跟踪或侵犯他人隐私，也不替代专业心理/医疗支持。**
@@ -30,10 +30,10 @@
 ```bash
 # 安装到当前项目（在 git 仓库根目录执行）
 mkdir -p .claude/skills
-git clone https://github.com/therealXiaomanChu/ex-partner-skill .claude/skills/create-memorial
+git clone https://github.com/southeast-syd/memorial-skill .claude/skills/create-memorial
 
 # 或安装到全局（所有项目都能用）
-git clone https://github.com/therealXiaomanChu/ex-partner-skill ~/.claude/skills/create-memorial
+git clone https://github.com/southeast-syd/memorial-skill ~/.claude/skills/create-memorial
 ```
 
 ### 依赖（可选）
@@ -58,15 +58,15 @@ pip3 install -r requirements.txt
 
 ### 管理命令
 
-| 命令 | 说明 |
-|------|------|
-| `/list-memorials` | 列出所有纪念 Skill |
-| `/{slug}` | 调用完整 Skill（像 ta 一样跟你说说话） |
-| `/{slug}-memory` | 回忆模式（帮你整理和回看记忆） |
-| `/{slug}-presence` | 陪伴模式（更偏向温柔鼓励与支持） |
-| `/memorial-rollback {slug} {version}` | 回滚到历史版本 |
-| `/delete-memorial {slug}` | 删除 |
-| `/let-go {slug}` | 放下（delete 的温柔别名） |
+| 命令                                    | 说明                                   |
+| --------------------------------------- | -------------------------------------- |
+| `/list-memorials`                     | 列出所有纪念 Skill                     |
+| `/{slug}`                             | 调用完整 Skill（像 ta 一样跟你说说话） |
+| `/{slug}-memory`                      | 回忆模式（帮你整理和回看记忆）         |
+| `/{slug}-presence`                    | 陪伴模式（更偏向温柔鼓励与支持）       |
+| `/memorial-rollback {slug} {version}` | 回滚到历史版本                         |
+| `/delete-memorial {slug}`             | 删除                                   |
+| `/let-go {slug}`                      | 放下（delete 的温柔别名）              |
 
 ---
 
@@ -124,23 +124,23 @@ pip3 install -r requirements.txt
 
 ### 数据源
 
-| 来源 | 格式 | 备注 |
-|------|------|------|
-| 微信聊天记录 | WeChatMsg / 留痕 / PyWxDump 导出 | 推荐，能保留日常对话细节 |
-| QQ 聊天记录 | txt / mht 导出 | 适合学生时代、亲友群聊等 |
-| 朋友圈/微博 | 截图 | 提取公开人设与生活轨迹 |
-| 照片 | JPEG/PNG（含 EXIF） | 提取时间线和地点、重要时刻 |
-| 纪念文案/悼词 | 纯文本 / PDF | 提取生命故事与他人视角 |
-| 口述/粘贴 | 纯文本 | 你的主观记忆与感受 |
+| 来源          | 格式                             | 备注                       |
+| ------------- | -------------------------------- | -------------------------- |
+| 微信聊天记录  | WeChatMsg / 留痕 / PyWxDump 导出 | 推荐，能保留日常对话细节   |
+| QQ 聊天记录   | txt / mht 导出                   | 适合学生时代、亲友群聊等   |
+| 朋友圈/微博   | 截图                             | 提取公开人设与生活轨迹     |
+| 照片          | JPEG/PNG（含 EXIF）              | 提取时间线和地点、重要时刻 |
+| 纪念文案/悼词 | 纯文本 / PDF                     | 提取生命故事与他人视角     |
+| 口述/粘贴     | 纯文本                           | 你的主观记忆与感受         |
 
 ### 生成的 Skill 结构
 
 每个纪念 Skill 由两部分组成，共同驱动输出：
 
-| 部分 | 内容 |
-|------|------|
-| **Part A — Shared Memories** | 共同经历、重要地点、inside jokes、日常片段、生命与关系时间线 |
-| **Part B — Warm Presence** | 5 层结构：硬规则 → 身份 → 说话风格 → 关心与支持方式 → 面对困难的态度 |
+| 部分                                | 内容                                                                     |
+| ----------------------------------- | ------------------------------------------------------------------------ |
+| **Part A — Shared Memories** | 共同经历、重要地点、inside jokes、日常片段、生命与关系时间线             |
+| **Part B — Warm Presence**   | 5 层结构：硬规则 → 身份 → 说话风格 → 关心与支持方式 → 面对困难的态度 |
 
 运行逻辑：`收到消息 → Warm Presence 判断 ta 可能会怎么回应 → Shared Memories 补充共同记忆 → 用 ta 的方式输出，同时温柔地指向“好好活着”`
 
@@ -189,7 +189,6 @@ create-memorial/
 * 本项目不鼓励把自己困在失去里；如果你发现自己长期无法进食/睡眠、强烈自责或出现自伤念头，请及时寻求专业心理/精神科帮助
 * ta 是一个真实的人，ta 有自己的人生。这个 Skill 只是你记忆中的 ta：它的使命是帮你更温柔地记得，也更稳地继续生活
 
-
 ---
 
 ### 推荐的聊天记录导出工具
@@ -199,6 +198,7 @@ create-memorial/
 - **[WeChatMsg](https://github.com/LC044/WeChatMsg)** — 微信聊天记录导出（Windows）
 - **[PyWxDump](https://github.com/xaoyaoo/PyWxDump)** — 微信数据库解密导出（Windows）
 - **留痕** — 微信聊天记录导出（macOS）
+
 ## 致敬 & 引用
 
 本项目的架构灵感直接来源于 **[前任.skill](https://github.com/therealXiaomanChu/ex-skill)**（by [therealXiaomanChu](https://github.com/therealXiaomanChu)）。本项目在此基础上将场景迁移到“逝者纪念与哀伤陪伴”，以 Shared Memories + Warm Presence 为核心，帮助生者更温柔地记得，并更稳地继续生活。致敬原作者的创意和开源精神。
@@ -218,6 +218,7 @@ create-memorial/
 ---
 
 ### 写在最后
+
 人的记忆是一种不讲道理的存储介质。
 你记不住高数公式，记不住车牌号，记不住今天是几号，但你清楚记得某年某个下午 ta 在厨房里忙着、在门口等你、或是在你崩溃时只说了一句“先吃饭”。那些瞬间太普通，却也太重要。
 这不公平。

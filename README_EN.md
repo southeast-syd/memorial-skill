@@ -11,8 +11,8 @@
 
 &nbsp;
 
-Provide source materials about someone you’ve lost (WeChat chat logs, QQ messages, social screenshots, photos, memorial texts), plus your own descriptions.  
-Generate an **AI memorial Skill that stays close to their presence** —  
+Provide source materials about someone you’ve lost (WeChat chat logs, QQ messages, social screenshots, photos, memorial texts), plus your own descriptions.
+Generate an **AI memorial Skill that stays close to their presence** —
 speaking with their catchphrases, replying in a way they might, remembering the ordinary-yet-important moments you shared.
 
 ⚠️ **This project is for personal grief processing and emotional healing only. Not for harassment, stalking, privacy invasion, and not a replacement for professional psychological/medical support.**
@@ -30,10 +30,10 @@ speaking with their catchphrases, replying in a way they might, remembering the 
 ```bash
 # Install to current project (run at repo root)
 mkdir -p .claude/skills
-git clone https://github.com/therealXiaomanChu/ex-partner-skill .claude/skills/create-memorial
+git clone https://github.com/southeast-syd/memorial-skill .claude/skills/create-memorial
 
 # Or install globally (available in all projects)
-git clone https://github.com/therealXiaomanChu/ex-partner-skill ~/.claude/skills/create-memorial
+git clone https://github.com/southeast-syd/memorial-skill ~/.claude/skills/create-memorial
 ```
 
 ### Dependencies (optional)
@@ -58,15 +58,15 @@ After creation, use `/{slug}` to invoke the memorial Skill and begin talking/rem
 
 ### Commands
 
-| Command | Description |
-|---------|-------------|
-| `/list-memorials` | List all memorial Skills |
-| `/{slug}` | Full Skill (talk with them, as remembered) |
-| `/{slug}-memory` | Memory mode (organize and revisit memories) |
-| `/{slug}-presence` | Presence mode (comfort & gentle encouragement) |
-| `/memorial-rollback {slug} {version}` | Roll back to a previous version |
-| `/delete-memorial {slug}` | Delete |
-| `/let-go {slug}` | Gentle alias for delete |
+| Command                                 | Description                                    |
+| --------------------------------------- | ---------------------------------------------- |
+| `/list-memorials`                     | List all memorial Skills                       |
+| `/{slug}`                             | Full Skill (talk with them, as remembered)     |
+| `/{slug}-memory`                      | Memory mode (organize and revisit memories)    |
+| `/{slug}-presence`                    | Presence mode (comfort & gentle encouragement) |
+| `/memorial-rollback {slug} {version}` | Roll back to a previous version                |
+| `/delete-memorial {slug}`             | Delete                                         |
+| `/let-go {slug}`                      | Gentle alias for delete                        |
 
 ---
 
@@ -129,23 +129,23 @@ Memorial     ❯ I know it hurts
 
 ### Data Sources
 
-| Source | Format | Notes |
-|--------|--------|-------|
-| WeChat chat logs | WeChatMsg / 留痕 / PyWxDump export | Recommended, preserves everyday conversation details |
-| QQ chat logs | txt / mht export | Great for school-era or family chats |
-| Moments/Weibo | Screenshots | Extracts public persona & life traces |
-| Photos | JPEG/PNG (with EXIF) | Timeline, locations, key moments |
-| Memorial texts / eulogies | Plain text / PDF | Life story and other perspectives |
-| Narration | Plain text | Your subjective memories and feelings |
+| Source                    | Format                             | Notes                                                |
+| ------------------------- | ---------------------------------- | ---------------------------------------------------- |
+| WeChat chat logs          | WeChatMsg / 留痕 / PyWxDump export | Recommended, preserves everyday conversation details |
+| QQ chat logs              | txt / mht export                   | Great for school-era or family chats                 |
+| Moments/Weibo             | Screenshots                        | Extracts public persona & life traces                |
+| Photos                    | JPEG/PNG (with EXIF)               | Timeline, locations, key moments                     |
+| Memorial texts / eulogies | Plain text / PDF                   | Life story and other perspectives                    |
+| Narration                 | Plain text                         | Your subjective memories and feelings                |
 
 ### Generated Skill Structure
 
 Each memorial Skill has two parts working together:
 
-| Part | Content |
-|------|---------|
-| **Part A — Shared Memories** | Shared experiences, important places, inside jokes, everyday fragments, life & relationship timeline |
-| **Part B — Warm Presence** | 5-layer structure: Hard rules → Identity → Speech style → Ways of caring/support → Attitude toward hardship & life |
+| Part                                | Content                                                                                                                |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Part A — Shared Memories** | Shared experiences, important places, inside jokes, everyday fragments, life & relationship timeline                   |
+| **Part B — Warm Presence**   | 5-layer structure: Hard rules → Identity → Speech style → Ways of caring/support → Attitude toward hardship & life |
 
 Runtime: `Message → Warm Presence decides how they’d respond → Shared Memories adds detail → output in their style, gently pointing toward “keep living well”`
 
@@ -211,15 +211,15 @@ The following tools are independent open-source projects. This project does not 
 
 ### Final words
 
-Human memory is an irrational storage medium.  
+Human memory is an irrational storage medium.
 You can’t remember formulas, license plates, or what day it is—yet you can remember an afternoon when they were busy in the kitchen, waiting at the door, or the one sentence they said when you fell apart: “Eat first.” Those moments are ordinary, and they are everything.
 
-It’s unfair.  
+It’s unfair.
 This Skill is a way to export those unfair memories—migrating them from a biological hard drive to a digital one.
 
 After exporting, you may realize: they weren’t that perfect, and they weren’t that terrible. They were simply who they were—someone who worried, who was stubborn, who couldn’t always express love well, and who still protected you in their own way.
 
-Yes—  
+Yes—
 at this very moment, sunlight shatters on the river into ten thousand summers, flickers, and gathers into a winter again. It happens while you nap, and you never notice.
 
 MIT License © [southeast-syd](https://github.com/southeast-syd)

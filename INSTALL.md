@@ -8,19 +8,19 @@
 
 ```bash
 mkdir -p .claude/skills
-git clone https://github.com/therealXiaomanChu/ex-partner-skill .claude/skills/create-memorial
+git clone https://github.com/southeast-syd/memorial-skill .claude/skills/create-memorial
 ```
 
 ### 全局安装
 
 ```bash
-git clone https://github.com/therealXiaomanChu/ex-partner-skill ~/.claude/skills/create-memorial
+git clone https://github.com/southeast-syd/memorial-skill ~/.claude/skills/create-memorial
 ```
 
 ### OpenClaw 安装
 
 ```bash
-git clone https://github.com/therealXiaomanChu/ex-partner-skill ~/.openclaw/workspace/skills/create-memorial
+git clone https://github.com/southeast-syd/memorial-skill ~/.openclaw/workspace/skills/create-memorial
 ```
 
 ---
@@ -65,6 +65,7 @@ pip3 install -r requirements.txt
 ### 手动复制
 
 如果以上工具都不方便，你也可以：
+
 1. 在微信中打开与 ta 的聊天窗口（你要做纪念的那个人）
 2. 手动选择并复制关键对话
 3. 粘贴到一个 txt 文件中
@@ -84,13 +85,17 @@ pip3 install -r requirements.txt
 ## 常见问题
 
 ### Q: 数据会上传到云端吗？
+
 A: 不会。所有数据都存储在你的本地文件系统中，不会上传到任何服务器。
 
 ### Q: 可以同时创建多个逝者纪念 Skill 吗？
+
 A: 可以。每个纪念对象会生成独立的 `memorials/{slug}/` 目录。
 
 ### Q: 创建后还能修改吗？
+
 A: 可以。说"ta不会这样说"触发对话纠正，或"我有新文件"追加原材料。每次修改都有版本存档，可以回滚。
 
 ### Q: 我想删除怎么办？
+
 A: 使用 `/delete-memorial {slug}` 或 `/let-go {slug}` 命令。
